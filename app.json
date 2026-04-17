@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "aquafeeder",
+    "slug": "aquafeeder",
+    "scheme": "aquafeeder",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "../assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "../assets/aqua_logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "../assets/aqua_logo.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "favicon": "../assets/aqua_logo.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-router"
+    ]
+  }
+}
